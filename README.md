@@ -18,7 +18,7 @@
 I'm a Computer Engineering undergraduate at **K.J. Somaiya College of Engineering**, interested in building reliable software systems at the intersection of **software engineering, AI/ML, backend systems, and developer tooling**.
 
 * 🔭 Currently building **agentic AI and retrieval systems**
-* 💼 Machine Learning Intern at **Larsen & Toubro**
+* 💼 Former Machine Learning Intern at **Larsen & Toubro**
 * 🌱 Exploring **RAG, multi-agent systems, AI evaluation, scalable backend systems, and developer infrastructure**
 * 🛠️ Open-source contributor to **Microsoft APM, TypeAgent, and Google Benchmark**
 * 🏆 Hackathon winner/finalist with experience taking ideas from prototype to working systems
@@ -26,15 +26,24 @@ I'm a Computer Engineering undergraduate at **K.J. Somaiya College of Engineerin
 
 ---
 
+## Education
+
+**K. J. Somaiya College of Engineering** · B.Tech in Computer Engineering
+
+* **B.Tech CGPA:** 8.73
+* **Honours in Data Science & Analytics CGPA:** 9.53
+
+---
+
 ## Experience
 
 ### Larsen & Toubro — Machine Learning Intern
 
-`Jun 2026 – Present`
+`Jun 2026 – Sep 2026`
 
 * Built an end-to-end **invoice intelligence pipeline** using Python and PaddleOCR PP-StructureV3 for extracting metadata and line-item tables from multi-page documents.
 * Engineered vendor-agnostic extraction with **confidence calibration, schema validation, cross-field consistency checks, structural repair, and exception handling**.
-* Implemented AI governance controls including **confidence-based guardrails, human-in-the-loop review, PII controls, audit logging, and drift monitoring**.
+* Implemented AI governance controls including **risk assessment, confidence-based guardrails, abstention and fallback policies, human review, PII controls, audit logging, and drift monitoring**.
 
 ### Virelity — Software Engineer Intern
 
@@ -49,6 +58,14 @@ I'm a Computer Engineering undergraduate at **K.J. Somaiya College of Engineerin
 
 * Built a **MERN research submission platform**, reducing review time by 40%.
 * Optimized APIs and database schemas, improving query performance by 35%.
+
+---
+
+## Publications
+
+**Event Causality Detection of Explicit and Implicit Relations across Intra- and Inter-Sentence Contexts**  
+Swapnali R. Kurhade, **Shreejay R. Kurhade**  
+Accepted book chapter in the ICCI 2026 proceedings, *Lecture Notes in Networks and Systems* (Springer).
 
 ---
 
@@ -73,6 +90,13 @@ I'm a Computer Engineering undergraduate at **K.J. Somaiya College of Engineerin
 
 ## Featured Projects
 
+### Bid3 — Real-Time Auction System
+
+**2nd Place, ETHGlobal Mumbai 2026 (Arkiv Track)**
+
+* Built ESP32 auction paddles and a dual-core gateway in C++, using a dedicated **2 ms GPIO sampling loop** and persistent BLE notifications to capture bids.
+* Separated input handling, bid verification, and I/O across FreeRTOS tasks so the system could give immediate feedback while processing bids.
+
 ### 📈 Nifty 50 Trading Simulator
 
 **Agent-Based Market Intelligence & Trading Simulation**
@@ -83,6 +107,7 @@ Designed a **6-agent AI swarm** combining market data, financial news, and macro
 
 * Built a low-latency market-data pipeline with **sub-10 second updates**.
 * Designed specialized agents for collaborative financial analysis and decision support.
+* Built a **3,000-path regime-aware Monte Carlo simulator** and evaluated an offline reinforcement learning policy across **48 stocks and 4,800 leakage-safe test folds**.
 
 ### 🔎 Classical RAG Pipeline
 
@@ -142,7 +167,7 @@ Agent-based financial advisory platform for **investments, tax analysis, and cas
 
 ## Achievements
 
-* ⭐ **ACM India Winter School 2026** — Selected for Multimodal and Reasoning-Aware Generative AI, IIIT Allahabad
+* ⭐ **ACM India Winter School 2026** (Multimodal and Reasoning-Aware Generative AI) — Selected, IIIT Allahabad
 * ⭐ **NexFellow Fellowship 2026** – Top 100 Fellow Globally
 * 🥈 **2nd Place** — ETHGlobal Mumbai 2026 (Arkiv Track)
 * 🥈 **2nd Place** — Revengers Hack 2026
