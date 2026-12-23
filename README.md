@@ -120,16 +120,7 @@ Built and benchmarked retrieval pipelines for querying long-form podcast transcr
 * Benchmarked multiple embedding models.
 * Implemented semantic retrieval, ranking, and systematic retrieval evaluation.
 
-### 💰 FinGenie
 
-**AI Financial Advisory Platform — Mumbai Hacks Finalist**
-
-Agent-based financial advisory platform for **investments, tax analysis, and cash-flow insights**.
-
-`AI Agents` `Pinecone` `Vector Search` `RAG`
-
-* Built an agent-based financial analysis workflow.
-* Improved retrieval speed by **50%** using Pinecone vector search.
 
 ---
 
